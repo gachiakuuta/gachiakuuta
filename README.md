@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="IMG_0119.jpeg" width="250" style="border-radius: 10px;" />
+<img src="C84C34C1-E0C3-4511-9ECC-06264194307E.gif" width="250" style="border-radius: 10px;" />
 
 <br/>
   
@@ -13,7 +13,7 @@
 
 <br/>
 
-<img src="IMG_0119.jpeg" width="250" style="border-radius: 10px;" />
+<img src="E8E56151-054B-44C5-A0B3-C33E47D6BAC8.gif" width="250" style="border-radius: 10px;" />
 
 <br/>
 
