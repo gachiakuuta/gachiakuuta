@@ -29,7 +29,11 @@
 </table>
 
 <br/><br/>
-  
+
+<img src="7242A203-D93D-4D23-A303-CFFBF1F1FCC6.gif" width="250" style="border-radius: 10px;" />
+
+<br/><br/>
+
 <a href="https://discord.com/users/250444648173010944">
 <img src="https://lanyard.cnrad.dev/api/250444648173010944?theme=dark&bg=0d1117&animated=true&hideDiscrim=true&borderRadius=10px&idleMessage=SLEEPING" alt="Discord status" />
 </a>
