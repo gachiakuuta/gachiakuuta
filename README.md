@@ -19,6 +19,41 @@
 
 <br/><br/>
 
+<p align="center">
+  <strong>Our Custom Pixel Emoji Collection</strong>
+</p>
+
+<p align="center">
+  <img src="https://cdn.discordapp.com/emojis/1332046446198788096.png?size=64" width="48" alt="battery" />
+  <img src="https://cdn.discordapp.com/emojis/1332046438254772244.png?size=64" width="48" alt="bosskey" />
+  <img src="https://cdn.discordapp.com/emojis/1332045737999073290.png?size=64" width="48" alt="chat" />
+  <img src="https://cdn.discordapp.com/emojis/1332046426376769628.png?size=64" width="48" alt="coffee" />
+  <img src="https://cdn.discordapp.com/emojis/1332046416419225671.png?size=64" width="48" alt="compass" />
+  <img src="https://cdn.discordapp.com/emojis/1332046369527038085.png?size=64" width="48" alt="crown" />
+  <img src="https://cdn.discordapp.com/emojis/1332046029750534194.png?size=64" width="48" alt="cursor" />
+  <img src="https://cdn.discordapp.com/emojis/1332046345481097326.png?size=64" width="48" alt="dpad" />
+  <img src="https://cdn.discordapp.com/emojis/1332046321946853437.png?size=64" width="48" alt="flag" />
+  <img src="https://cdn.discordapp.com/emojis/1332046297389072496.png?size=64" width="48" alt="flame" />
+  <img src="https://cdn.discordapp.com/emojis/1332046272852525088.png?size=64" width="48" alt="flower" />
+  <img src="https://cdn.discordapp.com/emojis/1332045704759349308.png?size=64" width="48" alt="goldstar" />
+  <img src="https://cdn.discordapp.com/emojis/1332046220834639872.png?size=64" width="48" alt="hammer" />
+  <img src="https://cdn.discordapp.com/emojis/1332046097278828686.png?size=64" width="48" alt="hourglass" />
+  <img src="https://cdn.discordapp.com/emojis/1332046062516568064.png?size=64" width="48" alt="lightbulb" />
+  <img src="https://cdn.discordapp.com/emojis/1332046396685160468.png?size=64" width="48" alt="pc" />
+  <img src="https://cdn.discordapp.com/emojis/1332045996146036736.png?size=64" width="48" alt="powerplug" />
+  <img src="https://cdn.discordapp.com/emojis/1332046248487944237.png?size=64" width="48" alt="present" />
+  <img src="https://cdn.discordapp.com/emojis/1332045961568194570.png?size=64" width="48" alt="resetbutton" />
+  <img src="https://cdn.discordapp.com/emojis/1332045832580628632.png?size=64" width="48" alt="rocket" />
+  <img src="https://cdn.discordapp.com/emojis/1332045773763903701.png?size=64" width="48" alt="skull" />
+  <img src="https://cdn.discordapp.com/emojis/1332045660316237874.png?size=64" width="48" alt="target" />
+  <img src="https://cdn.discordapp.com/emojis/1332045805875626177.png?size=64" width="48" alt="tools" />
+  <img src="https://cdn.discordapp.com/emojis/1332044399932346399.png?size=64" width="48" alt="trophy" />
+</p>
+
+<p align="center">
+  <a href="https://discord.gg/TYRFugKXZz">JOIN EPIC COMMUNITY</a>
+</p>
+
 <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=FFFFFF&text=Tech%20Stacks&height=30&fontSize=20" alt="Tech Stacks" />
 
 <div align="center">
