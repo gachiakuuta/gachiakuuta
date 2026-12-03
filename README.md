@@ -82,8 +82,6 @@
 <img alt="snake" src="https://raw.githubusercontent.com/gachiakuuta/gachiakuuta/output/github-snake.svg" />
 </picture>
 
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer](https://capsule-render.vercel.app/api?type=venom&height=300&color=gradient&section=header&reversal=false&text=Hi%2C+I%E2%80%99m+epic+boy&textBg=false&fontColor=FFFF&fontSize=70&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&stroke=FFFF&descSize=20&descAlign=50&descAlignY=60)" />
-
 <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" />
