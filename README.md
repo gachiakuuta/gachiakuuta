@@ -35,7 +35,7 @@
 <br/><br/>
 
 <a href="https://discord.com/users/250444648173010944">
-<img src="https://lanyard.cnrad.dev/api/250444648173010944?theme=dark&bg=0d1117&animated=true&hideDiscrim=true&borderRadius=10px&idleMessage=SLEEPING" alt="Discord status" />
+<img src="https://lanyard.cnrad.dev/api/250444648173010944?theme=light&bg=ffffff&animated=true&hideDiscrim=true&borderRadius=10px&idleMessage=SLEEPING" alt="Discord status" />
 </a>
 
 <br/><br/>
