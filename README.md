@@ -1,6 +1,6 @@
 <div align="center">
 
-https://capsule-render.vercel.app/api?type=venom&height=300&color=gradient&section=header&reversal=false&text=Hi%2C+I%E2%80%99m+epic+boy&textBg=false&fontColor=FFFF&fontSize=70&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&stroke=FFFF&descSize=20&descAlign=50&descAlignY=60
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer](https://capsule-render.vercel.app/api?type=venom&height=300&color=gradient&section=header&reversal=false&text=Hi%2C+I%E2%80%99m+epic+boy&textBg=false&fontColor=FFFF&fontSize=70&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&stroke=FFFF&descSize=20&descAlign=50&descAlignY=60)" />
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=35&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Hi,+I'm+Epic+Boy🤗;Epic+Boy+Main🤠;I+Use;Ipad+Now🍎🍏;Building+Websites/Tools🪩" alt="Typing SVG" />
 
