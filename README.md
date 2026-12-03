@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=35&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Hi,+I'm+Epic+Boy🤗;Epic+Boy+Main🤠;I+Use;Ipad+Now🍎🍏;Building+Websites/Tools🪩" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=35&pause=1000&color=FF4D8D&center=true&vCenter=true&width=500&lines=Hi,+I'm+Epic+Boy🤗;Epic+Boy+Main🤠;I+Use;Ipad+Now🍎🍏;Building+Websites/Tools🪩" alt="Typing SVG" />
 
 <br/>
 
@@ -9,7 +9,7 @@
 <br/>
   
 <br/>
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=35&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Watcher+Anime/Series🍻;Gamer+Stories+Games🎭;Student🧑🏻‍🎓" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=35&pause=1000&color=00E5FF&center=true&vCenter=true&width=500&lines=Watcher+Anime/Series🍻;Gamer+Stories+Games🎭;Student🧑🏻‍🎓" alt="Typing SVG" />
 
 <br/>
 
@@ -19,7 +19,7 @@
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=FFFFFF&text=Tech%20Stacks&height=30&fontSize=20" alt="Tech Stacks" />
+<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=FFD700&text=Tech%20Stacks&height=30&fontSize=20" alt="Tech Stacks" />
 
 <div align="center">
 
@@ -35,12 +35,12 @@
 <br/><br/>
 
 <a href="https://discord.com/users/250444648173010944">
-<img src="https://lanyard.cnrad.dev/api/250444648173010944?theme=dark&bg=0d1117&animated=true&hideDiscrim=true&borderRadius=10px&idleMessage=SLEEPING" alt="Discord status" />
+<img src="https://lanyard.cnrad.dev/api/250444648173010944?theme=dark&bg=1a0b2e&animated=true&hideDiscrim=true&borderRadius=10px&idleMessage=SLEEPING" alt="Discord status" />
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=FFFFFF&text=Profile%20View&height=30&fontSize=20" alt="Profile Views Label" />
+<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=00FF9C&text=Profile%20View&height=30&fontSize=20" alt="Profile Views Label" />
 
 <br/>
 
@@ -60,7 +60,7 @@
 <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
 
-<a href="https://github.com/gachiakuuta"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://github.com/gachiakuuta"><img src="https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </p>
@@ -71,10 +71,10 @@
 <br/><br/>
 <a href="https://github.com/gachiakuuta">
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=FFFFFF&text=Github%20Analytics&height=30&fontSize=20" alt="Github Analytics" />
+<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=FF7AF5&text=Github%20Analytics&height=30&fontSize=20" alt="Github Analytics" />
 
-![](https://github-readme-stats.shion.dev/api?username=gachiakuuta&theme=transparent&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=gachiakuuta&theme=transparent&hide_border=true) <br/>
+![](https://github-readme-stats.shion.dev/api?username=gachiakuuta&theme=radical&hide_border=true&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=gachiakuuta&theme=radical&hide_border=true) <br/>
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gachiakuuta/gachiakuuta/output/github-snake-dark.svg" />
