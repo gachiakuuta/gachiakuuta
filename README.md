@@ -26,8 +26,8 @@
 <div align="center">
 
 <table>
-<tr><td align="center"><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=html,nodejs,py,powershell&theme=dark" /></td></tr>
-<tr><td align="center"><b>Systemes</b></td><td><img src="https://skillicons.dev/icons?i=windows,powershell,vscode,apple&theme=dark" /></td></tr>
+<tr><td align="center"><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=html,nodejs,py,powershell&theme=light" /></td></tr>
+<tr><td align="center"><b>Systemes</b></td><td><img src="https://skillicons.dev/icons?i=windows,powershell,vscode,apple&theme=light" /></td></tr>
 </table>
 
 <br/><br/>
