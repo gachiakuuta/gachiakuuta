@@ -86,6 +86,8 @@
 
 ## Github Analytics
 
+<div align="center">
+
 ![](https://github-readme-stats.shion.dev/api?username=gachiakuuta&theme=transparent&hide_border=true&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=gachiakuuta&theme=transparent&hide_border=true) <br/>
 
@@ -95,7 +97,9 @@
 <img alt="snake" src="https://raw.githubusercontent.com/gachiakuuta/gachiakuuta/output/github-snake.svg" />
 </picture>
 
-<br/>
+<br/><br/>
+
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" />
 
