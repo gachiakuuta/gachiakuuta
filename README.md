@@ -6,15 +6,7 @@
 
 <br/>
 
-<img src="46936B14-D94C-4663-BA69-B7D9FC750033.gif" width="250" style="border-radius: 10px;" />
-
-<br/>
-
-<img src="08C2D79B-0086-4A90-8011-E31F2C42843A.gif" width="250" style="border-radius: 10px;" />
-
-<br/>
-
-<img src="754ED3EF-7A77-4CDE-A271-B405693C31D5.gif" width="250" style="border-radius: 10px;" />
+<img src="IMG_0058.jpeg" width="250" style="border-radius: 10px;" />
 
 <br/>
   
