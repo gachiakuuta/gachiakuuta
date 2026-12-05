@@ -11,7 +11,7 @@
 <br/>
   
 <br/>
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Watcher+Anime/Series🍻;Gamer+Stories+Games🎭;Student🧑🏻‍🎓" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Lmalal Asahbi" alt="Typing SVG" />
 
 <br/>
 
