@@ -50,7 +50,7 @@
 
 <sub>Profile Views</a></sub>
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=FFFFFF&text=Profile%20View&height=30&fontSize=20" alt="Profile Views Label" />
+<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=FFFFFF&text=Profile%20View&height=30&fontSize=20" />
 
 <br/>
 
