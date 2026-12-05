@@ -34,6 +34,10 @@
 
 <br/><br/>
 
+## Discord Status
+
+<div align="center">
+
 <a href="https://discord.com/users/250444648173010944">
 <img src="https://lanyard.cnrad.dev/api/250444648173010944?theme=light&bg=ffffff&animated=true&hideDiscrim=true&borderRadius=10px&idleMessage=SLEEPING" alt="Discord status" />
 </a>
