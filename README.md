@@ -92,7 +92,7 @@
 <div align="center">
 
 ![](https://github-readme-stats.shion.dev/api?username=gachiakuuta&theme=transparent&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=gachiakuuta&theme=transparent&hide_border=true) <br/>
+![](https://streak-stats.demolab.com/?user=gachiakuuta&theme=light&hide_border=true) <br/>
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gachiakuuta/gachiakuuta/output/github-snake-dark.svg" />
