@@ -50,8 +50,6 @@
 
 <sub>Profile Views</a></sub>
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=FFFFFF&text=Profile%20View&height=30&fontSize=10" />
-
 <br/>
 
 <img src="https://count.getloli.com/@gachiakuuta?theme=gelbooru&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" />
