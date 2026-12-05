@@ -6,6 +6,10 @@
 
 <br/>
 
+<img src="754ED3EF-7A77-4CDE-A271-B405693C31D5.gif" width="250" style="border-radius: 10px;" />
+
+<br/>
+
 <img src="C84C34C1-E0C3-4511-9ECC-06264194307E.gif" width="250" style="border-radius: 10px;" />
 
 <br/>
