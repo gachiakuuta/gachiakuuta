@@ -11,8 +11,7 @@
 <br/>
   
 <br/>
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Lmalal Asahbi" alt="Typing SVG" />
-
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Watcher+Anime/Series🍻;Gamer+Stories+Games🎭;Student🧑🏻‍🎓" alt="Typing SVG" />
 <br/>
 
 <img src="E8E56151-054B-44C5-A0B3-C33E47D6BAC8.gif" width="250" style="border-radius: 10px;" />
@@ -20,7 +19,7 @@
 <br/>
 
 <br/>
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Watcher+Anime/Series🍻;Gamer+Stories+Games🎭;Student🧑🏻‍🎓" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Lmalal Asahbi" alt="Typing SVG" />
 <br/>
 
 <img src="7242A203-D93D-4D23-A303-CFFBF1F1FCC6.gif" width="250" style="border-radius: 10px;" />
