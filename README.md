@@ -48,7 +48,7 @@
 
 <br/><br/>
 
-<sub>Profile Views</a></sub>
+## Profile Views
 
 <br/>
 
