@@ -19,12 +19,12 @@
 
 <br/>
 
-<img src="7242A203-D93D-4D23-A303-CFFBF1F1FCC6.gif" width="250" style="border-radius: 10px;" />
+<br/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=lmalal asahbi" alt="Typing SVG" />
 
 <br/>
-  
-<br/>
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=lamala asahbi" alt="Typing SVG" />
+
+<img src="7242A203-D93D-4D23-A303-CFFBF1F1FCC6.gif" width="250" style="border-radius: 10px;" />
 
 <br/><br/>
 
