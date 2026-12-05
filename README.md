@@ -30,7 +30,7 @@
 
 <br/>
 
-<img src="C84C34C1-E0C3-4511-9ECC-06264194307E.gif" width="250" style="border-radius: 10px;" />
+<img src="3C64869A-1932-4864-9A37-CE2A93C26BC9.gif" width="250" style="border-radius: 10px;" />
 
 <br/>
 
