@@ -19,7 +19,7 @@
 
 <br/><br/>
 
-<sub>Tech Stacks</a></sub>
+## Teck Stacks
 
 <div align="center">
 
