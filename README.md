@@ -19,6 +19,8 @@
 
 <br/>
 
+<img src="7242A203-D93D-4D23-A303-CFFBF1F1FCC6.gif" width="250" style="border-radius: 10px;" />
+
 <br/><br/>
 
 ## Teck Stacks
@@ -29,10 +31,6 @@
 <tr><td align="center"><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=html,nodejs,py,powershell&theme=light" /></td></tr>
 <tr><td align="center"><b>Systemes</b></td><td><img src="https://skillicons.dev/icons?i=windows,powershell,vscode,apple&theme=light" /></td></tr>
 </table>
-
-<br/><br/>
-
-<img src="7242A203-D93D-4D23-A303-CFFBF1F1FCC6.gif" width="250" style="border-radius: 10px;" />
 
 <br/><br/>
 
