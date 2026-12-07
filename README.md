@@ -34,11 +34,7 @@
 <tr>
 <td align="center"><b>Manga</b></td>
 <td><img src="IMG_0013.png" width="90" /><img src="IMG_0011.jpeg" width="90" /><img src="IMG_0009.jpeg" width="90" /><img src="IMG_0010.jpeg" width="90" /></td>
-</tr>
 <tr>
-<td align="center"><b>Anime</b></td>
-<td><img src="1E889314-FDF9-4092-B7B7-325B64C4EE48.gif" width="90" /><img src="3C64869A-1932-4864-9A37-CE2A93C26BC9.gif" width="90" /></td>
-</tr>
 </table>
 
 <br/>
