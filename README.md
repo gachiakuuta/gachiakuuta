@@ -7,12 +7,11 @@
 <br/>
 
 <div align="center">
-  <img
-    src="3C64869A-1932-4864-9A37-CE2A93C26BC9.gif"
-    width="250"
-    height="250"
-    style="border-radius: 50%; object-fit: cover;"
-  />
+
+<div align="center">
+  <img src="3C64869A-1932-4864-9A37-CE2A93C26BC9.gif"
+       width="250"
+       height="250" />
 </div>
 
 <br/>
