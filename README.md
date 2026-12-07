@@ -33,7 +33,7 @@
 <table>
 <tr>
 <td align="center"><b>Manga</b></td>
-<td><img src="C84C34C1-E0C3-4511-9ECC-06264194307E.gif" width="90" /><img src="E8E56151-054B-44C5-A0B3-C33E47D6BAC8.gif" width="90" /><img src="7242A203-D93D-4D23-A303-CFFBF1F1FCC6.gif" width="90" /></td>
+<td><img src="IMG_0013.png="90" /><img src="IMG_0011.jpeg" width="90" /><img src="IMG_0009.jpeg" width="90" /><img src="IMG_0010.jpeg" width="90" /></td>
 </tr>
 <tr>
 <td align="center"><b>Anime</b></td>
