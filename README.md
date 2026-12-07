@@ -8,7 +8,7 @@
 
 <div align="center">
 
-<img src="3C64869A-1932-4864-9A37-CE2A93C26BC9_circle_279x279.gif" width="250" />
+<img src="cropped_3C64869A-1932-4864-9A37-CE2A93C26BC9.gif" width="250" />
 
 <br/>
   
