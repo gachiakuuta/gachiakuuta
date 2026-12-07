@@ -24,7 +24,7 @@
 
 <br/>
 
-<img src="D918473F-21B1-44F1-9408-DE3B245C6A24.gif" />
+<img src="3EF995C5-32AE-42D0-BFF7-60AD6482B5F9.gif" />
 
 <br/>
 
