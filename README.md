@@ -32,8 +32,6 @@
 
 <div align="center">
 
-My Favorites Anime
-
 <table>
 <tr>
 <td align="center"><b>Manga</b></td>
