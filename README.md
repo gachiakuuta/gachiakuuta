@@ -72,7 +72,7 @@
 
 <div align="center">
 
-<img src="https://count.getloli.com/@gachiakuuta?theme=gelbooru&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" />
+<img src="https://count.getloli.com/@gachiakuuta?theme=random&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" />
 </a>
 
 <sub>Powered by <a href="https://github.com/journey-ad/Moe-Counter">Moe-Counter</a></sub>
