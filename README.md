@@ -22,6 +22,10 @@
 
 <br/>
 
+<img src="3EF995C5-32AE-42D0-BFF7-60AD6482B5F9.gif" />
+
+<br/>
+
 ## My Favorites Anime
 
 <div align="center">
