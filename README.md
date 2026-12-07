@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="IMG_0550.png" width="250" style="border-radius: 10px;" />
+<img src="IMG_0550.png" width="250" />
 
 <br/>
   
