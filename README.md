@@ -6,7 +6,12 @@
 
 <br/>
 
-<img src="IMG_0550.png" width="250" />
+<div align="center">
+  <img src="3C64869A-1932-4864-9A37-CE2A93C26BC9.gif"
+       width="150"
+       height="150"
+       style="border-radius: 50%; object-fit: cover;">
+</div>
 
 <br/>
   
