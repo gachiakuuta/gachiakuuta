@@ -38,6 +38,31 @@
 
 <br/>
 
+## My Favorites Anime
+
+<div align="center">
+
+<img src="C84C34C1-E0C3-4511-9ECC-06264194307E.gif" width="250" style="border-radius: 10px;" />
+
+<br/>
+
+<img src="E8E56151-054B-44C5-A0B3-C33E47D6BAC8.gif" width="250" style="border-radius: 10px;" />
+
+<br/>
+
+<br/>
+<img src="7242A203-D93D-4D23-A303-CFFBF1F1FCC6.gif" width="250" style="border-radius: 10px;" />
+
+<br/>
+
+<img src="1E889314-FDF9-4092-B7B7-325B64C4EE48.gif" width="250" style="border-radius: 10px;" />
+
+<br/>
+
+<img src="3C64869A-1932-4864-9A37-CE2A93C26BC9.gif" width="250" style="border-radius: 10px;" />
+
+<br/>
+
 ## Teck Stacks
 
 <div align="center">
