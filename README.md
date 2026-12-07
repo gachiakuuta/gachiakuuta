@@ -42,7 +42,7 @@
 
 <div align="center">
 
-<img src="C84C34C1-E0C3-4511-9ECC-06264194307E.gif" width="250" style="border-radius: 10px;" />
+<img src="C84C34C1-E0C3-4511-9ECC-06264194307E.gif" width="250" />
 
 <br/>
 
