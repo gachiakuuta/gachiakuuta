@@ -19,10 +19,6 @@
 <br/>
 
 <br/>
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Introverted" alt="Typing SVG" />
-<br/>
-
-<br/>
 
 <img src="3EF995C5-32AE-42D0-BFF7-60AD6482B5F9.gif" />
 
