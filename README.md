@@ -33,7 +33,7 @@
 <table>
 <tr>
 <td align="center"><b>Manga</b></td>
-<td><img src="IMG_0013.png="90" /><img src="IMG_0011.jpeg" width="90" /><img src="IMG_0009.jpeg" width="90" /><img src="IMG_0010.jpeg" width="90" /></td>
+<td><img src="IMG_0013.png="90" /><img src="IMG_0011.jpeg" width="90" /><img src="IMG_0009.jpeg" width="90" /></td>
 </tr>
 <tr>
 <td align="center"><b>Anime</b></td>
