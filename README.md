@@ -18,7 +18,7 @@
 
 <br/>
 
-<img src="E8E56151-054B-44C5-A0B3-C33E47D6BAC8.gif" width="250" />
+<img src="E8E56151-054B-44C5-A0B3-C33E47D6BAC8.gif" width="250" style="border-radius: 0px;" />
 
 <br/>
 
