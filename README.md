@@ -8,7 +8,7 @@
 
 <div align="center">
 
-<img src="IMG_0550.png" width="250" />
+<img src="IMG_0597.png" width="250" />
 
 <br/>
   
