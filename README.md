@@ -57,7 +57,7 @@
 <div align="center">
 
 <a href="https://discord.com/users/250444648173010944">
-<img src="https://lanyard.cnrad.dev/api/250444648173010944?theme=light&bg=00000000&animated=true&hideDiscrim=true&borderRadius=10px&idleMessage=SLEEPING" alt="Discord status" />
+<img src="https://lanyard.cnrad.dev/api/250444648173010944?theme=light&bg=FFFFFF00&animated=true&hideDiscrim=true&borderRadius=10px&idleMessage=SLEEPING" alt="Discord status" />
 </a>
 
 <sub>Powered by <a href="https://github.com/Phineas/lanyard">Lanyard</a></sub>
