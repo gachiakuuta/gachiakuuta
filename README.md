@@ -123,7 +123,7 @@
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1a7f37&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0f9d58&height=120&section=footer" />
 
 <br/>
 
