@@ -117,9 +117,7 @@
 
 <br/><br/>
 
-<p align="center">
-  <img src="assets/space-shooter.gif" alt="Space Shooter" />
-</p>
+![My GitHub Game](game.gif)
 
 </div>
 
