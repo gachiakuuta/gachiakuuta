@@ -115,15 +115,17 @@
 <img alt="snake" src="https://raw.githubusercontent.com/gachiakuuta/gachiakuuta/output/github-snake.svg" />
 </picture>
 
-<br/><br/>
+<br/>
 
 ![My GitHub Game](game.gif)
 
+<br/>
+
 </div>
 
-<img src="https://camo.githubusercontent.com/a3fb014b4cdcc7cd0bbe703b2edec40e2b1409863a34040b3b6958172c5965a7/68747470733a2f2f63617073756c652d72656e6465722e76657263656c2e6170702f6170693f747970653d776176696e6726636f6c6f723d313062393831266865696768743d3130302673656374696f6e3d666f6f746572" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=3a7d60&height=120&section=footer" />
 
-<br/><br/>
+<br/>
 
 </a>
 </div>
