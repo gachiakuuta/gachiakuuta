@@ -118,7 +118,7 @@
 <br/><br/>
 
 <p align="center">
-<img src="assets/space-shooter.gif" alt="Space Shooter" />
+  <img src="assets/space-shooter.gif" alt="Space Shooter" />
 </p>
 
 </div>
