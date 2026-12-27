@@ -115,12 +115,6 @@
 <img alt="snake" src="https://raw.githubusercontent.com/gachiakuuta/gachiakuuta/output/github-snake.svg" />
 </picture>
 
-<br/>
-
-![My GitHub Game](game.gif)
-
-<br/>
-
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0f9d58&height=120&section=footer" />
